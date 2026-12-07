@@ -1,0 +1,23 @@
+{
+  "name": "lnd-ai-engineering",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  }
+}

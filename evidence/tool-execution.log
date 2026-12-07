@@ -1,0 +1,72 @@
+Week 1 acceptance suite — terminal output
+Run mode: scripted Gemini model and fixture search; LangChain executes the real local tool callbacks.
+Command: ASSIGNMENT_EVIDENCE=/tmp/week1-evidence.json npm test
+
+{"tool":"tavily_search","args":{"query":"frontend developer India React accessibility"}}
+✔ /career/analyze · Frontend with React (11.902958ms)
+{"tool":"tavily_search","args":{"query":"backend developer India Node.js SQL"}}
+✔ /career/analyze · Backend with Node (3.393667ms)
+{"tool":"tavily_search","args":{"query":"junior AI Engineer India Python"}}
+✔ /career/analyze · AI beginner (2.781ms)
+{"tool":"tavily_search","args":{"query":"entry backend developer Toronto APIs testing"}}
+✔ /career/analyze · Location and timeline (2.617ms)
+{"tool":"tavily_search","args":{"query":"backend developer India"}}
+✔ /career/analyze · Search outage (2.86ms)
+✔ /career/analyze · Agent skipped research (1.766542ms)
+✔ /career/analyze · Missing role (1.190584ms)
+{"tool":"get_university_information","args":{"topic":"library"}}
+✔ /helpdesk/chat · Library after dark (4.85ms)
+{"tool":"get_university_information","args":{"topic":"fees"}}
+✔ /helpdesk/chat · Fee deadline (3.427667ms)
+{"tool":"get_university_information","args":{"topic":"attendance"}}
+✔ /helpdesk/chat · Attendance threshold (2.520916ms)
+{"tool":"get_university_information","args":{"topic":"examination"}}
+{"tool":"get_university_information","args":{"topic":"fees"}}
+✔ /helpdesk/chat · Exam and fee dates (2.437625ms)
+{"tool":"get_university_information","args":{"topic":"hostel Wi-Fi"}}
+✔ /helpdesk/chat · Unknown information (2.019584ms)
+{"tool":"get_university_information","args":{"topic":"scholarship"}}
+✔ /helpdesk/chat · Scholarship eligibility (1.909167ms)
+✔ /helpdesk/chat · Wrong body field (0.920042ms)
+{"tool":"get_total_expenses","args":{}}
+✔ /expenses/chat · Total spending (1.829375ms)
+{"tool":"get_category_expenses","args":{"category":"FOOD"}}
+✔ /expenses/chat · Food category (2.250125ms)
+{"tool":"get_expense_breakdown","args":{}}
+{"tool":"get_budget_status","args":{}}
+✔ /expenses/chat · Top category and remaining budget (2.816541ms)
+{"tool":"get_budget_status","args":{"proposedAmount":8000}}
+✔ /expenses/chat · Affordability (2.481875ms)
+{"tool":"get_budget_status","args":{}}
+✔ /expenses/chat · Budget remaining (2.087292ms)
+{"tool":"get_expense_breakdown","args":{}}
+✔ /expenses/chat · Cutback suggestions (2.010458ms)
+{"tool":"get_category_expenses","args":{"category":"rent"}}
+✔ /expenses/chat · Unrecorded category (4.851125ms)
+{"tool":"search_product","args":{"productName":"MacBook Air"}}
+✔ /shopping/chat · Store lookup (3.810541ms)
+{"tool":"filter_products","args":{"category":"laptop","maxPrice":60000}}
+✔ /shopping/chat · Inclusive price ceiling (4.393583ms)
+{"tool":"check_stock","args":{"productName":"Dell Inspiron"}}
+✔ /shopping/chat · Unavailable Dell (2.352875ms)
+{"tool":"filter_products","args":{"category":"laptop","maxPrice":60000,"minRamGB":16}}
+✔ /shopping/chat · 16 GB under budget (1.988209ms)
+{"tool":"search_product","args":{"productName":"ASUS Vivobook"}}
+{"tool":"tavily_search","args":{"query":"ASUS Vivobook 16GB India price"}}
+✔ /shopping/chat · External comparison (2.05575ms)
+{"tool":"tavily_search","args":{"query":"ASUS Vivobook price"}}
+✔ /shopping/chat · External search outage (2.110458ms)
+{"tool":"filter_products","args":{"category":"laptop","maxPrice":60000}}
+{"tool":"filter_products","args":{"category":"accessories","maxPrice":60000}}
+{"tool":"quote_bundle","args":{"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"maxPrice":60000}}
+✔ /shopping/chat · Bundle within budget (2.348542ms)
+✔ /shopping/chat · General question (1.598334ms)
+✔ /shopping/chat · Blank prompt (1.038292ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 449.415541
